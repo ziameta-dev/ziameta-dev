@@ -58,8 +58,6 @@ My core strength is combining **solid system design, clean backend architecture,
 
 ---
 
-## 📈 Keywords / Profile Visibility
-
 **Full Stack Developer | Full Stack Expert | React Developer | Node.js Developer | MERN Stack Developer | Backend Developer | React.js | Node.js | Senior Full Stack Developer | Full Stack Specialist**  
 
 **Full-Stack Developer (React / Node.js) | React/NestJS/AWS Developer | Full Stack Web Developer | React / Next.js Developer | React.js Expert | Node.js Expert | MERN Stack Developer | Python Full Stack Developer | Full Stack Laravel Developer | Enterprise SaaS Developer**
